@@ -1,0 +1,4 @@
+streamlit
+openai
+wikipedia
+python-dotenv
